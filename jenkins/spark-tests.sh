@@ -32,6 +32,8 @@ ARTF_ROOT="$WORKSPACE/jars"
 WGET_CMD="${WGET_CMD:-wget -q -P $ARTF_ROOT -t 3}"
 PROJECT_REPO_HOST=$(sed -E 's#^(.*://)?([^/@]*@)?([^/:]+).*#\3#' <<< "$PROJECT_REPO")
 
+exit 3
+
 download_maven_jars() {
   local coordinates=$1
   local exclude_group_ids=${2:-}
